@@ -1,4 +1,18 @@
-.venv/
-.env
+# Python
 __pycache__/
 *.pyc
+.venv/
+
+# API keys
+.env
+
+# Streamlit / local data
+chat_history.json
+chroma_db/
+
+# macOS
+.DS_Store
+
+# Uploaded documents
+sample_documents/*
+!sample_documents/sample.txt
